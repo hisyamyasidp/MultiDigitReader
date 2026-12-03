@@ -4,6 +4,7 @@ dataset/mnist/
 dataset/_raw_mnist/
 
 # 2. File Sementara / Scratch
+models/pipeline_stages
 scratch/
 *.tmp
 
@@ -25,3 +26,4 @@ Thumbs.db
 
 # File Tugas
 PANDUAN TUGAS Computer Vision - Nop2026.docx
+Laporan_Akhir_P3.docx
